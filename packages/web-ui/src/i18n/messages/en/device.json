@@ -1,0 +1,6 @@
+{
+  "title": "Connect your terminal",
+  "description": "Enter the code shown by fish-line login to authorize this terminal.",
+  "approve": "Approve terminal",
+  "approved": "Terminal approved"
+}

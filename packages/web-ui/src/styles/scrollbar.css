@@ -1,0 +1,33 @@
+/*
+ * Fish Audio native scrollbar: a thin pill thumb on a transparent track.
+ * `iv-prompt-scrollbar` is the class the design-system components carry;
+ * `fish-scrollbar` is the same treatment for the app's own scroll containers.
+ */
+.iv-prompt-scrollbar,
+.fish-scrollbar {
+  --fish-scrollbar-thumb: var(--fish-v2-fill-strong);
+  scrollbar-width: thin;
+  scrollbar-color: var(--fish-scrollbar-thumb) transparent;
+}
+
+.iv-prompt-scrollbar::-webkit-scrollbar,
+.fish-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.iv-prompt-scrollbar::-webkit-scrollbar-track,
+.fish-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.iv-prompt-scrollbar::-webkit-scrollbar-thumb,
+.fish-scrollbar::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background: var(--fish-scrollbar-thumb);
+}
+
+.iv-prompt-scrollbar::-webkit-scrollbar-corner,
+.fish-scrollbar::-webkit-scrollbar-corner {
+  background: transparent;
+}

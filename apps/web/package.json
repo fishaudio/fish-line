@@ -1,0 +1,45 @@
+{
+  "name": "@fish-line/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:demo": "vite --mode demo",
+    "build": "vite build",
+    "build:demo": "vite build --mode demo",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fish-line/web-ui": "workspace:*",
+    "@fishaudio/design": "workspace:*",
+    "@fishaudio/design-tokens": "workspace:*",
+    "@fontsource-variable/geist-mono": "^5.2.5",
+    "@fontsource-variable/onest": "^5.2.5",
+    "@fontsource/lato": "^5.2.5",
+    "@tanstack/react-query": "^5.76.0",
+    "i18next": "^24.2.3",
+    "livekit-client": "^2.26.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-i18next": "^15.4.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "autoprefixer": "^10.4.21",
+    "jsdom": "^26.1.0",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "tailwindcss-animate": "^1.0.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

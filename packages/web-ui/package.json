@@ -1,0 +1,50 @@
+{
+  "name": "@fish-line/web-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./i18n": "./src/i18n/index.ts",
+    "./app/*": "./src/app/*.tsx",
+    "./components/*": "./src/components/*.tsx",
+    "./lib/router": "./src/lib/router.tsx",
+    "./lib/*": "./src/lib/*.ts",
+    "./styles/index.css": "./src/styles/index.css",
+    "./styles/scrollbar.css": "./src/styles/scrollbar.css",
+    "./test/render": "./src/test/render.tsx",
+    "./test-setup": "./src/test-setup.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fishaudio/design": "workspace:*",
+    "@fishaudio/design-tokens": "workspace:*",
+    "@tanstack/react-query": "^5.76.0",
+    "i18next": "^24.2.3",
+    "i18next-browser-languagedetector": "^8.0.4",
+    "livekit-client": "^2.26.2",
+    "lucide-react": "^0.560.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-hook-form": "^7.54.0",
+    "react-i18next": "^15.4.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

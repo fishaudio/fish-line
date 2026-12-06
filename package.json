@@ -1,0 +1,17 @@
+{
+  "name": "fish-line",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter @fish-line/web dev",
+    "dev:web:demo": "pnpm --filter @fish-line/web dev:demo",
+    "build:web": "pnpm --filter @fish-line/web build",
+    "build:web:demo": "pnpm --filter @fish-line/web build:demo",
+    "typecheck:web": "pnpm --filter @fish-line/web-ui typecheck && pnpm --filter @fish-line/web typecheck",
+    "test:web": "pnpm --filter @fish-line/web-ui test && pnpm --filter @fish-line/web test"
+  }
+}

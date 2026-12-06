@@ -1,0 +1,53 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: fishline
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-fishline_dev_password}
+      POSTGRES_DB: fish_line
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fishline -d fish_line"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  server:
+    image: ghcr.io/fishaudio/fish-line-server:${FISH_LINE_TAG:-latest}
+    build: .
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "${PORT:-8787}:8787"
+    environment:
+      BIND_ADDR: 0.0.0.0:8787
+      DATABASE_URL: postgres://fishline:${POSTGRES_PASSWORD:-fishline_dev_password}@postgres:5432/fish_line
+      DATA_DIR: /data
+      FISH_API_KEY: ${FISH_API_KEY:?Set FISH_API_KEY in .env}
+      FISH_WEBHOOK_SECRET: ${FISH_WEBHOOK_SECRET:?Set FISH_WEBHOOK_SECRET in .env}
+      FISH_LINE_PROFILE_KEY: ${FISH_LINE_PROFILE_KEY:?Set FISH_LINE_PROFILE_KEY in .env}
+      FISH_LINE_ADMIN_TOKEN: ${FISH_LINE_ADMIN_TOKEN:?Set FISH_LINE_ADMIN_TOKEN in .env}
+      FISH_LINE_ENDPOINT_URL: ${FISH_LINE_ENDPOINT_URL:-}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-}
+      WEB_BASE_URL: ${WEB_BASE_URL:-}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-}
+    volumes:
+      - server_data:/data
+
+  # Optional tunnel for self-hosters behind NAT so Fish Agent Platform can POST webhooks.
+  # Run with: docker compose --profile tunnel up -d
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    profiles: ["tunnel"]
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run --token ${CLOUDFLARED_TOKEN:-}
+    depends_on:
+      - server
+
+volumes:
+  pg_data:
+  server_data:

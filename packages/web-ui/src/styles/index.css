@@ -1,0 +1,45 @@
+@import "@fishaudio/design-tokens/css/base-v2.css";
+@import "@fishaudio/design-tokens/css/semantic-v2.css";
+@import "@fishaudio/design-tokens/css/fonts.css";
+@import "./scrollbar.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --fish-scrollbar-thumb: var(--fish-v2-fill-strong);
+}
+
+html {
+  font-family: var(--font-body);
+  background: var(--fish-v2-background-default);
+  color: var(--fish-v2-text-body);
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--fish-v2-background-default);
+}
+
+/* The Fish Audio icon stroke: Lucide outlines at an optical 1.8px. */
+svg.lucide {
+  stroke-width: 1.8 !important;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--fish-v2-accent-default) 24%, transparent);
+}

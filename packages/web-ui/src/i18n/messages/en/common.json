@@ -1,0 +1,19 @@
+{
+  "loading": "Loading",
+  "splash": {
+    "opening": "Opening Fish Line",
+    "openingLine": "Opening your line",
+    "connecting": "Connecting to Fish Line",
+    "signingIn": "Signing you in"
+  },
+  "connectionError": {
+    "title": "Can't reach your Fish Line server",
+    "description": "Check that the server is running and that this page is allowed to connect to it, then try again."
+  },
+  "actions": {
+    "tryAgain": "Try again",
+    "cancel": "Cancel",
+    "save": "Save",
+    "signOut": "Sign out"
+  }
+}

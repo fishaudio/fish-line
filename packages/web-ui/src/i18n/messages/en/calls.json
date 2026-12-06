@@ -1,0 +1,17 @@
+{
+  "title": "Calls",
+  "newCall": "New call",
+  "searchPlaceholder": "Search calls",
+  "empty": "No calls yet",
+  "listenLive": "Listen live",
+  "endCall": "End call",
+  "placeCall": "Place call",
+  "consult": {
+    "needsAnswer": "Needs your answer",
+    "yourAgentIsAsking": "Your agent is asking",
+    "replyPlaceholder": "Tell your agent what to say",
+    "sendReply": "Send reply",
+    "transferToMe": "Transfer to me",
+    "hangUp": "Hang up"
+  }
+}

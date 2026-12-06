@@ -1,0 +1,24 @@
+/*
+ * Font family roles bound by the Web component library. The app's root
+ * document defines the same stacks inline so they apply before hydration;
+ * standalone consumers (docs, tests) import this file instead.
+ */
+:root {
+  --font-lato: "Lato";
+  --font-onest: "Onest Variable";
+  --font-geist-mono: "Geist Mono Variable";
+  --font-description:
+    var(--font-lato), "Lato", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Microsoft YaHei",
+    "Source Han Sans SC", "Noto Sans CJK SC", "Heiti SC", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-heading:
+    var(--font-onest), "Onest", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Microsoft YaHei",
+    "Source Han Sans SC", "Noto Sans CJK SC", "Heiti SC", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-body: var(--font-heading);
+  --font-code:
+    var(--font-geist-mono), "Geist Mono", ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}

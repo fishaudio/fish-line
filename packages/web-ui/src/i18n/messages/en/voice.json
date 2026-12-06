@@ -1,0 +1,11 @@
+{
+  "title": "Voice",
+  "setupTitle": "Set up your voice",
+  "setupDescription": "Have a two-minute conversation with your agent. It collects the details it needs for calls and, with your consent, clones your voice.",
+  "modes": {
+    "callMe": "Call my phone",
+    "talkInBrowser": "Talk in the browser"
+  },
+  "startConversation": "Start conversation",
+  "startOver": "Start over"
+}

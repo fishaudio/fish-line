@@ -1,0 +1,2 @@
+ALTER TABLE users
+    ADD COLUMN IF NOT EXISTS fish_agent_config_version INTEGER NOT NULL DEFAULT 0;

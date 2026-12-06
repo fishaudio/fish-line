@@ -1,0 +1,9 @@
+{
+  "title": "Numbers",
+  "defaultCallerId": "Default caller ID",
+  "emptyTitle": "No numbers yet",
+  "emptyDescription": "Search below to give your line a US phone number.",
+  "searchTitle": "Add a US phone number",
+  "purchaseFailed": "This number could not be added. Try another one.",
+  "purchaseConnectionLost": "Connection was lost before confirmation. Check your numbers list before trying another."
+}

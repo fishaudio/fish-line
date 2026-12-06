@@ -1,0 +1,27 @@
+{
+  "name": "@fishaudio/design-tokens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fish Audio design tokens: Base DS primitives, semantic-v2 Light/Dark roles, font roles and the Tailwind preset.",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": "./tokens.ts",
+    "./tokens": "./tokens.ts",
+    "./css/base-v2.css": "./css/base-v2.css",
+    "./css/semantic-v2.css": "./css/semantic-v2.css",
+    "./css/fonts.css": "./css/fonts.css",
+    "./tailwind-preset": "./tailwind-preset.ts",
+    "./package.json": "./package.json",
+    "./scale": "./scale.ts"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^3.4.0"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@types/node": "^22.15.0"
+  }
+}

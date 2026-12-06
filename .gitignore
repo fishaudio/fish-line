@@ -1,0 +1,24 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Node / Web
+node_modules/
+apps/web/dist/
+apps/web/dist-demo/
+apps/web/.vite/
+*.tsbuildinfo
+
+# Local env & SQLite dev databases
+.env
+.env.local
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
